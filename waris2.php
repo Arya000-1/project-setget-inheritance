@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <?php
+include("waris1.php");
+
+class OrangSunda extends Orang{
+}
+
+class OrangInggris extends Orang{
+protected $asal="England"; 
+function UcapSalam(){
+echo "Hello. My name is ".$this->nama."<br>";
+}
+function UcapNegara(){ 
+echo "I'm from ".$this->asal."<br>";
+} 
+}
+$kabayan=new OrangSunda("Kabayan"); $kabayan->UcapSalam();
+$william=new OrangInggris("Prince William"); $william->UcapSalam(); $william->UcapNegara();
+?>
+</body>
+</html>
